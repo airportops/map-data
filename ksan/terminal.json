@@ -1,0 +1,269 @@
+{
+ "source": "San Diego's passenger facilities: written by data/airports/ksan/build_terminal_ksan.py; facts in docs/research_notes/2026-12-21-ksan-terminal-facilities.md; placed in OpenStreetMap outlines (OpenStreetMap contributors, ODbL); NM from the runway 27 threshold, as ksan.json",
+ "terminals": [
+  {
+   "id": "T1",
+   "outline": "Terminal 1",
+   "airside": "T1",
+   "counters": {
+    "value": 66,
+    "conf": "C",
+    "source": "New T1 fact sheet, Aug 2025"
+   },
+   "kiosks": {
+    "value": 69,
+    "conf": "C",
+    "source": "New T1 fact sheet, Aug 2025"
+   },
+   "checkIn": [
+    {
+     "id": "T1-checkin-west",
+     "x": -0.7347,
+     "y": 0.013,
+     "errorM": 15,
+     "level": 2
+    },
+    {
+     "id": "T1-checkin-east",
+     "x": -0.6517,
+     "y": -0.0109,
+     "errorM": 15,
+     "level": 2
+    }
+   ],
+   "checkpoint": {
+    "id": "T1-checkpoint",
+    "x": -0.6939,
+    "y": 0.0181,
+    "errorM": 15,
+    "level": 2,
+    "lanes": {
+     "value": 13,
+     "conf": "C",
+     "source": "New T1 fact sheet, Aug 2025"
+    },
+    "ends": [
+     [
+      -0.7095,
+      0.0226
+     ],
+     [
+      -0.6705,
+      0.0114
+     ]
+    ]
+   },
+   "exit": {
+    "id": "T1-exit",
+    "x": -0.638,
+    "y": -0.0025,
+    "errorM": 15,
+    "level": 2
+   },
+   "reclaim": "T1",
+   "belts": [
+    {
+     "id": "T1-belt-2",
+     "x": -0.6428,
+     "y": 0.0102,
+     "errorM": 15,
+     "level": 1
+    },
+    {
+     "id": "T1-belt-3",
+     "x": -0.6573,
+     "y": 0.0143,
+     "errorM": 15,
+     "level": 1
+    },
+    {
+     "id": "T1-belt-4",
+     "x": -0.6713,
+     "y": 0.0184,
+     "errorM": 15,
+     "level": 1
+    },
+    {
+     "id": "T1-belt-5",
+     "x": -0.6895,
+     "y": 0.0236,
+     "errorM": 15,
+     "level": 1
+    },
+    {
+     "id": "T1-belt-6",
+     "x": -0.7077,
+     "y": 0.0289,
+     "errorM": 15,
+     "level": 1
+    },
+    {
+     "id": "T1-belt-7",
+     "x": -0.7206,
+     "y": 0.0326,
+     "errorM": 15,
+     "level": 1
+    },
+    {
+     "id": "T1-belt-8",
+     "x": -0.7362,
+     "y": 0.0371,
+     "errorM": 15,
+     "level": 1
+    }
+   ]
+  },
+  {
+   "id": "T2East",
+   "outline": "Terminal 2 East",
+   "airside": "T2",
+   "counters": {
+    "value": 9,
+    "conf": "I",
+    "source": "none published: Terminal 2 West's 32 in 25,000 sq ft, for this hall's 7,400"
+   },
+   "kiosks": {
+    "value": 3,
+    "conf": "I",
+    "source": "none published: Terminal 2 West's 10 in 25,000 sq ft, for this hall's 7,400"
+   },
+   "checkIn": [
+    {
+     "id": "T2East-checkin",
+     "x": -1.0432,
+     "y": 0.0243,
+     "errorM": 15,
+     "level": 2
+    }
+   ],
+   "checkpoint": {
+    "id": "T2-checkpoint-5",
+    "x": -1.0221,
+    "y": 0.0389,
+    "errorM": 15,
+    "level": 2,
+    "lanes": {
+     "value": 6,
+     "conf": "I",
+     "source": "none published: 5 from its floor area, 6 to 7 from its busiest hour"
+    }
+   },
+   "exit": {
+    "id": "T2East-exit",
+    "x": -1.0324,
+    "y": 0.0367,
+    "errorM": 15,
+    "level": 2
+   },
+   "reclaim": "T2West",
+   "belts": []
+  },
+  {
+   "id": "T2West",
+   "outline": "Terminal 2 West",
+   "airside": "T2",
+   "counters": {
+    "value": 32,
+    "conf": "S",
+    "source": "Airport Technology, for the 2013 lobby"
+   },
+   "kiosks": {
+    "value": 10,
+    "conf": "S",
+    "source": "Airport Technology, for the 2013 lobby"
+   },
+   "checkIn": [
+    {
+     "id": "T2West-checkin-west",
+     "x": -1.2419,
+     "y": 0.0162,
+     "errorM": 20,
+     "level": 2
+    },
+    {
+     "id": "T2West-checkin-east",
+     "x": -1.1582,
+     "y": 0.0173,
+     "errorM": 20,
+     "level": 2
+    }
+   ],
+   "checkpoint": {
+    "id": "T2-checkpoint-6",
+    "x": -1.2084,
+    "y": 0.0297,
+    "errorM": 20,
+    "level": 2,
+    "lanes": {
+     "value": 12,
+     "conf": "S",
+     "source": "NBC San Diego, 26 Mar 2013"
+    }
+   },
+   "exit": {
+    "id": "T2West-exit",
+    "x": -1.1836,
+    "y": 0.0243,
+    "errorM": 20,
+    "level": 2
+   },
+   "reclaim": "T2West",
+   "belts": [
+    {
+     "id": "T2-belt-1",
+     "x": -1.0713,
+     "y": 0.0259,
+     "errorM": 25,
+     "level": 1
+    },
+    {
+     "id": "T2-belt-2",
+     "x": -1.0788,
+     "y": 0.0259,
+     "errorM": 25,
+     "level": 1
+    },
+    {
+     "id": "T2-belt-3",
+     "x": -1.0896,
+     "y": 0.0259,
+     "errorM": 25,
+     "level": 1
+    },
+    {
+     "id": "T2-belt-4",
+     "x": -1.1085,
+     "y": 0.0259,
+     "errorM": 25,
+     "level": 1
+    },
+    {
+     "id": "T2-belt-5",
+     "x": -1.1166,
+     "y": 0.0259,
+     "errorM": 25,
+     "level": 1
+    },
+    {
+     "id": "T2-belt-6",
+     "x": -1.1247,
+     "y": 0.0259,
+     "errorM": 25,
+     "level": 1
+    }
+   ],
+   "customs": {
+    "id": "T2-customs",
+    "x": -1.2365,
+    "y": 0.0243,
+    "errorM": 25,
+    "level": 1,
+    "belts": {
+     "value": 2,
+     "conf": "S",
+     "source": "PCL, the contractor"
+    }
+   }
+  }
+ ]
+}
